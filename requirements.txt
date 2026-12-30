@@ -1,0 +1,54 @@
+
+# -------------------------------
+# Streamlit UI
+# -------------------------------
+streamlit
+
+# -------------------------------
+# Audio Processing
+# -------------------------------
+openai-whisper
+yt-dlp
+pydub
+ffmpeg-python
+imageio-ffmpeg
+
+# -------------------------------
+# LangChain and Groq
+# -------------------------------
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# -------------------------------
+# RAG Pipeline
+# -------------------------------
+chromadb
+sentence-transformers
+huggingface-hub
+
+# -------------------------------
+# Translation
+# -------------------------------
+deep-translator
+sarvamai
+
+# -------------------------------
+# PDF and Text Export
+# -------------------------------
+reportlab
+fpdf2
+
+# -------------------------------
+# Environment Variables
+# -------------------------------
+python-dotenv
+
+# -------------------------------
+# Utilities
+# -------------------------------
+requests
+numpy
+pandas
+tqdm
