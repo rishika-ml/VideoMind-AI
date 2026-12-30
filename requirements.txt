@@ -10,6 +10,7 @@ streamlit
 openai-whisper
 yt-dlp
 pydub
+audioop-lts
 ffmpeg-python
 imageio-ffmpeg
 

@@ -6,8 +6,8 @@ LangChain, ChromaDB, and yt-dlp.
 ## Streamlit deployment
 
 1. Select `app.py` as the Streamlit entry point.
-2. Streamlit will use Python 3.11, which is required for pydub's
-   `audioop` compatibility.
+2. Streamlit will use Python 3.14 if the existing app environment is already
+   configured for it. `audioop-lts` supplies the removed `audioop` module.
 3. Add these values under Streamlit Community Cloud **Secrets**:
 
 ```toml
